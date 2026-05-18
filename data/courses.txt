@@ -1,0 +1,6 @@
+01|Web Programming|5|1|PK
+02|System Analaysis and Design|5|2|TK
+03|Image Processing|5|4|SK
+04|Computer Graphics|5|5|TK
+05|Software Requirements|5|5|HG
+06|Visual Based Programming|5|5|NÇ

@@ -1,0 +1,5 @@
+220303024|Nursima Demirel|Computer Engineering|3|ND
+220303001|Ayşe Yılmaz|Computer Engineering|3|AY
+220303002|Ahmet Demir|Computer Engineering|3|AD
+220303023|Cem Kurşun|Computer Engineering|3|CK
+220303021|Merve Şahin|Computer Engineering|3|MŞ
